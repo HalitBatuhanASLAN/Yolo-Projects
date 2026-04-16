@@ -1,0 +1,35 @@
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+
+# ============ Sanal Ortamlar ============
+venv/
+env/
+ENV/
+.venv/
+
+# ============ PyInstaller ============
+build/
+dist/
+*.spec.bak
+
+# ============ IDE ============
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============ Proje Dosyaları ============
+usage_stats.json
+user_config.json
+*.log
+
+# ============ OS ============
+.DS_Store
+Thumbs.db
+desktop.ini

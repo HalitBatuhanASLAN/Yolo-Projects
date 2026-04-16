@@ -1,0 +1,9 @@
+opencv-python>=4.8.0
+mediapipe>=0.10.9
+pyautogui>=0.9.54
+numpy>=1.24
+Flask>=3.0.0
+pywebview>=5.0
+Pillow>=10.0
+# PyInstaller sadece .exe build için gerekli
+pyinstaller>=6.0
